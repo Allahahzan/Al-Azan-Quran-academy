@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://allahahzan.github.io/Al-Azan-Quran-academy/sitemap.xml
