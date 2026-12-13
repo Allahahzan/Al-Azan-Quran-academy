@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="en"><meta name="google-site-verification" content="GaYONVLHR7iobikvXXHJdOwGzd6r754lzr-jZLVG19w" />
+<html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="google-site-verification" content="GaYONVLHR7iobikvXXHJdOwGzd6r754lzr-jZLVG19w" />
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Al-Azhan International Quran Academy | Learn Quran Online</title>
 <meta name="description" content="Online Quran academy for children and adults: Noorani Qaida, Quran with Tajweed, English and Urdu translation, Hifz and Islamic Studies.">
-<!-- Google Search Console: paste your verification meta tag here -->
 <link rel="canonical" href="https://allahahzan.github.io/Al-Azan-Quran-academy/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Al-Azhan International Quran Academy">
@@ -170,5 +170,11 @@ all("[data-wa]").forEach(a=>{a.href=wa(MSG);a.target="_blank";a.rel="noopener"})
 all("[data-mail]").forEach(a=>{a.href="mailto:"+EMAIL;if("show"in a.dataset)a.textContent=EMAIL});
 const open=()=>{const e=location.hash&&document.getElementById(location.hash.slice(1));if(e&&e.tagName==="DETAILS")e.open=true};addEventListener("hashchange",open);open();
 const box=$("#cookie");let saved;try{saved=localStorage.getItem("consent")}catch(e){}box.hidden=!!saved;
-$("#custom").onclick=()=>$("#prefs").hidden=false;$("#reopen").onclick=()=>{box.hidden=fa
-  
+$("#custom").onclick=()=>$("#prefs").hidden=false;$("#reopen").onclick=()=>{box.hidden=false;$("#prefs").hidden=false};
+all("[data-c]").forEach(b=>b.onclick=()=>{const t=b.dataset.c;if(t!=="save")$("#an").checked=$("#ad").checked=t==="all";
+try{localStorage.setItem("consent",JSON.stringify({analytics:$("#an").checked,ads:$("#ad").checked}))}catch(e){}
+// Load Analytics / AdSense here only if allowed above
+box.hidden=true});
+</script>
+</body>
+</html>
